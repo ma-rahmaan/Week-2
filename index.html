@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexPlanet Task 2</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ApexPlanet Task 2</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#contact">Contact</a>
+            <a href="#todo">To-Do</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h2><h2>ApexPlanet Internship Task 2</h2>
+            <p>Contact Form Validation, Responsive Design
+                and Dynamic To-Do List.</p>
+            <button onclick="showMessage()">Explore</button>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="features">
+
+        <div class="card">
+            <h3>HTML5</h3>
+            <p>Semantic and structured webpages.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS3</h3>
+            <p>Responsive layouts using Grid & Flexbox.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Dynamic DOM manipulation and validation.</p>
+        </div>
+
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+
+        <h2>Contact Form</h2>
+
+        <form id="contactForm">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Enter Name">
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Email">
+
+            <textarea id="message"
+                      placeholder="Enter Message"></textarea>
+
+            <button type="submit">Submit</button>
+
+            <p id="formMessage"></p>
+
+        </form>
+
+    </section>
+
+    <!-- To Do Section -->
+    <section id="todo">
+
+        <h2>To-Do List</h2>
+
+        <div class="todo-container">
+
+            <input type="text"
+                   id="taskInput"
+                   placeholder="Add Task">
+
+            <button onclick="addTask()">
+                Add Task
+            </button>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 ApexPlanet Internship Task 2</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
